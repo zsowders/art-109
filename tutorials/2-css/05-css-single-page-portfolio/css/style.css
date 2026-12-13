@@ -1,3 +1,109 @@
+/* CSS Resets */
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+/* respecting user font size preferences */
+html {
+    font-size: 100%;
+}
+
+/* General CSS */
+
 body {
-    background-color: #f2e7ed;
+    background-color: #e4e0e3;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 1.3rem;
+    line-height: 1.5;
+}
+
+header {
+    padding: 2rem;
+    margin-bottom: 1rem;
+    background-color: rgb(206, 177, 204);
+    color: #5a3d5a;
+    border-bottom: #a27da0 2px solid;
+    text-align: center;
+
+}
+
+nav {
+    position: absolute;
+    right: 1rem;
+    top: 1rem;
+
+}
+
+nav a {
+    text-decoration: none;
+    color: #5a3d5a;
+    display: inline-block;
+    margin: 0 1.2rem;
+}
+
+header h1 {
+    font-size: 3rem;
+}
+
+
+.about-section, .portfolio-section, .contact-section {
+    margin-bottom: 5rem;
+}
+
+.about-content, .portfolio-content, .contact-content {
+    max-width: 60rem;
+    margin: 0 auto;
+    padding: 2rem 0;
+}
+
+.about-section h2, .portfolio-section h2, .contact-section h2 {
+    padding: 2rem 0;
+}
+
+.portfolio-item {
+    margin-bottom: 6rem;
+    background-color: #efe3ef;
+    padding: 4rem;
+    text-align: center;
+    border-radius: 1rem;
+    box-shadow: 5px 5px 10px rgb(204, 196, 199);
+    border: 2px #8e598c solid;
+}
+
+.portfolio-item h3 {
+    margin: 1rem 0;
+}
+
+.portfolio-item p {
+    font-size: 1.2rem;
+}
+
+.portfolio-item img {
+    max-width: 100%;
+    margin: 0 auto;
+    display: block;
+    border-radius: 1rem;
+}
+
+.about-section {
+    background-color: #cab8c9;
+    
+}
+
+.portfolio-section {
+    background-color: #e5dee5;
+    
+}
+
+footer {
+    background-color: #ab99aa;
+    color: #ffffff;
+    padding: 1rem;
+    text-align: right;
+}
+
+footer p {
+    font-size: 1.2rem;
 }
