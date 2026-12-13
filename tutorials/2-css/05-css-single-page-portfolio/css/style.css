@@ -1,3 +1,17 @@
+/* Color Palette */
+
+:root {
+
+--bg-color-1: #FFFCFF;
+--bg-color-2: #efebef;
+--font: #560617;
+--accent-1: #EE4266;
+--accent-2: #85B651;
+--accent-3: #E3BAC3;
+
+}
+
+
 /* CSS Resets */
 
 * {
@@ -6,26 +20,48 @@
 }
 
 /* respecting user font size preferences */
+
 html {
     font-size: 100%;
 }
 
 /* General CSS */
 
+html {
+    scroll-behavior: smooth;
+}
+
 body {
-    background-color: #e4e0e3;
-    font-family: Arial, Helvetica, sans-serif;
+    background-color: var(--bg-color-1);
+    color: var(--font);
+    font-family: "Mulish", sans-serif;
     font-size: 1.3rem;
     line-height: 1.5;
+    text-align: center;
+}
+
+@media (max-width: 650px) {
+    body {
+        font-size: 1.2rem;
+    }
 }
 
 header {
     padding: 2rem;
     margin-bottom: 1rem;
-    background-color: rgb(206, 177, 204);
-    color: #5a3d5a;
-    border-bottom: #a27da0 2px solid;
+    background-color: var(--accent-1);
+    color: var(--font);
+    border-bottom: var(--accent-3) 2px solid;
     text-align: center;
+
+}
+
+header h1 {
+    font-size: 3rem;
+    font-family: "Philosopher", sans-serif;
+    text-decoration: underline;
+    text-decoration-style: double;
+    text-decoration-color:var(--accent-2);
 
 }
 
@@ -38,15 +74,39 @@ nav {
 
 nav a {
     text-decoration: none;
-    color: #5a3d5a;
+    color: var(--font);
     display: inline-block;
     margin: 0 1.2rem;
+    transition: all .5s ease;
 }
 
-header h1 {
-    font-size: 3rem;
+nav a:hover {
+    color: var(--accent-2);
+    transform: scale(1.2);
 }
 
+@media (max-width:750px) {
+    nav a {
+        margin: 0 .5rem;
+    }
+}
+
+main {
+    margin: 0;
+
+}
+
+@media (max-width: 850px) {
+    main {
+        margin: 3rem;
+    }
+}
+
+@media (max-width: 600px) {
+    main {
+        margin: 1rem;
+    }
+}
 
 .about-section, .portfolio-section, .contact-section {
     margin-bottom: 5rem;
@@ -64,13 +124,26 @@ header h1 {
 
 .portfolio-item {
     margin-bottom: 6rem;
-    background-color: #efe3ef;
+    background-color: var(--accent-3);
+    color: var(--font);
     padding: 4rem;
-    text-align: center;
     border-radius: 1rem;
     box-shadow: 5px 5px 10px rgb(204, 196, 199);
-    border: 2px #8e598c solid;
+    border: 2px var(--accent-1) solid;
 }
+
+@media (max-width: 800px) {
+    .portfolio-item{
+        padding: 3rem;
+    }
+}
+
+@media (max-width: 600px) {
+    .portfolio-item{
+        padding: 2rem;
+    }
+}
+
 
 .portfolio-item h3 {
     margin: 1rem 0;
@@ -87,23 +160,31 @@ header h1 {
     border-radius: 1rem;
 }
 
-.about-section {
-    background-color: #cab8c9;
+.about-section, .contact-section {
+     background-color: var(--bg-color-2);
     
 }
 
 .portfolio-section {
-    background-color: #e5dee5;
+    background-color: var(--bg-color-1);
     
 }
 
+
 footer {
-    background-color: #ab99aa;
-    color: #ffffff;
+    background-color: var(--accent-1);
+    color: var(--font);
     padding: 1rem;
     text-align: right;
 }
 
 footer p {
     font-size: 1.2rem;
+}
+
+
+/* style classes */
+
+.accent-1 {
+    color:var(--accent-2);
 }
