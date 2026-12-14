@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zoee Sowders Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Mulish:ital,wght@0,200..1000;1,200..1000&family=Philosopher:ital,wght@0,400;0,700;1,400;1,700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/baguetteBox.css">
+</head>
+
+<body>
+    <header>
+        <nav class="navbar">
+            <div>
+                <h1>Zoee Sowders</h1>
+            </div>
+            <div class="nav">
+                <button class="hamburger">≡</button>
+                <ul class="nav-menu">
+                    <li><a href="#about-section">About</a></li>
+                    <li><a href="#portfolio-section">Works</a></li>
+                    <li><a href="#contact-section">Contact</a></li>
+                </ul>
+            </div>
+
+        </nav>
+    </header>
+    <main>
+        <section class="about-section" id="about-section">
+            <div class="about-content">
+                <h2><span class="accent-1">₍^. .^₎Ⳋ</span> About Me</h2>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ea tempore ad, omnis natus inventore nisi,
+                    amet, quam itaque aliquam quod error consequuntur nostrum perspiciatis dicta fugiat praesentium
+                    illum vel soluta.</p>
+            </div>
+        </section>
+        <section class="portfolio-section" id="portfolio-section">
+            <div class="portfolio-content">
+                <h2>My Work</h2>
+                <div class="flex-container-grid">
+                    <div class="portfolio-item flex-item-grid">
+                        <a href="images/portfolio1.jpg" data-caption="Unicorn's Respite"><img src="images/portfolio1.jpg"
+                            alt="A pale unicorn resting on a lavender oval against a dark green background."></a>
+                        <h3>Unicorn's Respite</h3>
+                        <p>A unicorn taking a rest, resonant of medieval paintings and tapestries.</p>
+                    </div>
+                    <div class="portfolio-item flex-item-grid">
+                        <a href="images/portfolio2.jpg" data-caption="Dark Waters"><img src="images/portfolio2.jpg"
+                            alt="A women draped in glittering cloth with white eyes sitting on a misty background."></a>
+                        <h3>Dark Waters</h3>
+                        <p>The siren waits patiently for her prey, sitting in the mist.</p>
+                    </div>
+                    <div class="portfolio-item flex-item-grid">
+                        <a href="images/portfolio3.jpg" data-caption="Guardian of the Stars"><img src="images/portfolio3.jpg" alt="A brightly attired woman stands ready for battle."></a>
+                        <h3>Guardian of the Stars</h3>
+                        <p>Artwork done as fanart for the game League of Legends, of a Star Guardian, a magical
+                            protector of
+                            the galaxy.</p>
+                    </div>
+                    <div class="portfolio-item flex-item-grid">
+                        <img src="images/portfolio4.jpg"
+                            alt="A woman dresed in fancy clothes, with a gold border surrounding her.">
+                        <h3>Gilding</h3>
+                        <p>A portrait of a vampire, clad in her finery.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="contact-section" id="contact-section">
+            <div class="contact-content">
+                <h2>Contact Me!</h2>
+                <p>Email: zoee.sowders@sjsu.edu</p>
+            </div>
+        </section>
+    </main>
+    <footer class="flex-container">
+        <p>&copy; 2026 Zoee Sowders</p>
+        <div class="social-links">
+            <a href="#"><img src="images/icon-logo-instagram.png" alt="instagram icon"></a>
+            <a href="#"><img src="images/icon-logo-twitter.png" alt="twitter icon"></a>
+            <a href="#"><img src="images/icon-logo-youtube.png" alt="youtube icon"></a>
+        </div>
+    </footer>
+    <script src="js/hamburger.js"></script>
+    <script src="js/baguetteBox.js"></script>
+    <script>
+        baguetteBox.run(".flex-container-grid", {
+            captions: true
+        })
+    </script>
+</body>
+
+</html>
