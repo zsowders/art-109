@@ -21,15 +21,15 @@
 
     // SVG shapes used on the buttons
     var leftArrow = '<svg width="44" height="60">' +
-            '<polyline points="30 10 10 30 30 50" stroke="rgba(194, 67, 226, 0.5)" stroke-width="4"' +
+            '<polyline points="30 10 10 30 30 50" stroke="rgba(226, 67, 136, 0.5)" stroke-width="4"' +
               'stroke-linecap="butt" fill="none" stroke-linejoin="round"/>' +
             '</svg>',
         rightArrow = '<svg width="44" height="60">' +
-            '<polyline points="14 10 34 30 14 50" stroke="rgba(249, 5, 5, 0.5)" stroke-width="4"' +
+            '<polyline points="14 10 34 30 14 50" stroke="rgba(226, 67, 136, 0.5)" stroke-width="4"' +
               'stroke-linecap="butt" fill="none" stroke-linejoin="round"/>' +
             '</svg>',
         closeX = '<svg width="30" height="30">' +
-            '<g stroke="rgb(0, 254, 127)" stroke-width="4">' +
+            '<g stroke="rgb(102, 223, 83)" stroke-width="4">' +
             '<line x1="5" y1="5" x2="25" y2="25"/>' +
             '<line x1="5" y1="25" x2="25" y2="5"/>' +
             '</g></svg>';
@@ -48,7 +48,7 @@
             afterShow: null,
             afterHide: null,
             onChange: null,
-            overlayBackgroundColor: 'rgba(103, 103, 103, 0.8)',
+            overlayBackgroundColor: 'rgba(220, 193, 193, 0.8)',
             closeX: closeX,
             leftArrow: leftArrow,
             rightArrow: rightArrow,
