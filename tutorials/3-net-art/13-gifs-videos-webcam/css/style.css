@@ -1,0 +1,22 @@
+
+.fishy {
+    position: absolute;
+    top: 70px;
+    left: 30px;
+    scale: 200%;
+}
+
+.fishfruit {
+    position: relative;
+    margin: 50px auto;
+    max-width: 400px;
+    font-size: 3rem;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.im-banana {
+    position: absolute;
+    top: 40px;
+    left: 50px;
+    scale: 300%;
+}
