@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Moon &amp; Myrrh — Medieval Goods</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700&family=IM+Fell+English:ital@0;1&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="site-header">
+        <a class="logo" href="#home">✦ Moon &amp; Myrrh</a>
+        <nav aria-label="Main navigation">
+            <a href="#shop">Shop</a>
+            <a href="#about">Our story</a>
+            <span class="bag">Bag: <span id="bag-count">0</span></span>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero" id="home">
+            <p class="eyebrow">A little shop of wonders</p>
+            <h1>Find a little<br><em>magic.</em></h1>
+            <p>Hand-picked treasures for modern-day adventurers.</p>
+            <a class="button" href="#shop">Browse the wares</a>
+        </section>
+
+        <section class="shop" id="shop">
+            <h2>Shop the collection</h2>
+            <div class="products">
+                <article class="product">
+                    <div class="product-icon potion" role="img" aria-label="Potion bottle">🧪</div>
+                    <h3>Moonwater Elixir</h3>
+                    <p>Rose and lavender oils</p>
+                    <div class="buy-row"><span>$28</span><button type="button" data-name="Moonwater Elixir">Add to bag</button></div>
+                </article>
+                <article class="product">
+                    <div class="product-icon ring" role="img" aria-label="Ring">💍</div>
+                    <h3>Stargazer Ring</h3>
+                    <p>Brass and moonstone</p>
+                    <div class="buy-row"><span>$46</span><button type="button" data-name="Stargazer Ring">Add to bag</button></div>
+                </article>
+                <article class="product">
+                    <div class="product-icon candle" role="img" aria-label="Candle">🕯️</div>
+                    <h3>Hearthlight Candle</h3>
+                    <p>Beeswax and cedar</p>
+                    <div class="buy-row"><span>$34</span><button type="button" data-name="Hearthlight Candle">Add to bag</button></div>
+                </article>
+            </div>
+            <p id="message" aria-live="polite"></p>
+        </section>
+
+        <section class="about" id="about">
+            <h2>Made with wonder</h2>
+            <p>We gather curious, useful things from thoughtful makers. Every parcel is packed with care and a touch of old-world magic.</p>
+        </section>
+    </main>
+
+    <footer>✦ Moon &amp; Myrrh <span>Gathered with wonder. Sent with care.</span></footer>
+    <script src="js/main.js"></script>
+</body>
+</html>
